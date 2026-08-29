@@ -9,11 +9,6 @@ export interface Note {
   updatedAt: string;
 }
 
-export interface NoteListResponse {
-  notes: Note[];
-  totalPages: number;
-}
-
 export interface CreateNotePayload {
   title: string;
   content: string;

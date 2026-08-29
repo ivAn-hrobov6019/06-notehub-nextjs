@@ -1,5 +1,5 @@
 import axios from "axios";
-import type { CreateNotePayload, Note, NoteListResponse } from "@/types/note";
+import type { CreateNotePayload, Note } from "@/types/note";
 
 const API_BASE_URL = "https://notehub-public.goit.study/api";
 
@@ -36,9 +36,7 @@ export const fetchNoteById = async (id: string): Promise<Note> => {
   return data;
 };
 
-export const createNote = async (
-  payload: CreateNotePayload
-): Promise<Note> => {
+export const createNote = async (payload: CreateNotePayload): Promise<Note> => {
   const { data } = await api.post<Note>("/notes", payload);
   return data;
 };
@@ -47,3 +45,8 @@ export const deleteNote = async (id: string): Promise<Note> => {
   const { data } = await api.delete<Note>(`/notes/${id}`);
   return data;
 };
+
+export interface NoteListResponse {
+  notes: Note[];
+  totalPages: number;
+}
