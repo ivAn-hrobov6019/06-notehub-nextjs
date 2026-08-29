@@ -1,0 +1,21 @@
+.main {
+  display: flex;
+  justify-content: center;
+  padding: 48px 24px;
+}
+
+.container {
+  max-width: 720px;
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.description {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
